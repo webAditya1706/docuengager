@@ -1,0 +1,11 @@
+#content{
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    min-height: 200px;
+    padding: 0px 30px;
+}
+
+.wrap-text{
+    white-space: normal;
+  word-break: break-word;
+}
